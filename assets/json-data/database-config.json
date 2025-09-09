@@ -2,7 +2,7 @@
   "nameServer": "N Q D",
   "host": "localhost",
   "user": "root",
-  "password": "",
+  "password": "lukaku1",
   "database": "bot-zalo-dqt",
   "port": 3306,
   "tablePlayerZalo": "players_zalo",

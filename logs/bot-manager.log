@@ -66,3 +66,1955 @@ Nội Dung Lỗi: TypeError: Cannot read properties of undefined (reading 'some'
 2025-08-11 13:54:56 - Failed to stop bot: kill ESRCH
 2025-08-11 13:54:57 - Bot started
 2025-08-11 13:54:57 - Bot restarted
+2025-09-08 00:48:48 - Bot started
+2025-09-08 00:48:52 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-08 00:49:34 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-08 00:49:35 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-08 00:49:35 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-08 00:49:35 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-08 00:49:35 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-08 00:49:35 - [bot stdout] Đã tải xong config anti service
+
+2025-09-08 00:49:35 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+Đã nạp dữ liệu game từ file thành công
+Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+
+2025-09-08 00:49:35 - [bot stdout] Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+
+2025-09-08 00:49:35 - [bot stdout] Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+
+2025-09-08 00:49:35 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-08 00:49:35 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-08 00:49:35 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-08 00:49:45 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-08 00:49:45 - [bot stdout] ✓ Đã kiểm tra/tạo bảng account
+
+2025-09-08 00:49:45 - [bot stdout] ✓ Đã tạo bảng players_zalo
+✓ Khởi tạo database thành công
+
+2025-09-08 00:57:24 - Bot started
+2025-09-08 00:57:29 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-08 00:58:10 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-08 00:58:11 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-08 00:58:11 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-08 00:58:11 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-08 00:58:11 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-08 00:58:11 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+Đã tải xong config anti service
+Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-08 00:58:11 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-08 00:58:11 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+
+2025-09-08 00:58:11 - [bot stdout] Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+
+2025-09-08 00:58:11 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-08 00:58:22 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-08 00:58:22 - [bot stdout] [31mERROR[0m Another connection is opened, closing this one
+
+2025-09-08 00:58:22 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-08 01:03:35 - Bot started
+2025-09-08 01:03:40 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-08 01:04:23 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-08 01:04:23 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-08 01:04:23 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-08 01:04:23 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-08 01:04:24 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+
+2025-09-08 01:04:24 - [bot stdout] Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+
+2025-09-08 01:04:24 - [bot stdout] Khởi động service quản lý data game hoàn tất
+
+2025-09-08 01:04:24 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-08 01:04:24 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-08 01:04:24 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+Đã tải xong config anti service
+
+2025-09-08 01:04:24 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-08 01:04:24 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-08 01:04:36 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-08 01:04:36 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-08 01:05:00 - [bot stderr] Lỗi khi gọi API TikTok: ReferenceError: URL_TIKTOK_SEARCH_HOANGDEV is not defined
+    at searchVideoTiktok (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/tiktok/tiktok-service.js:65:41)
+    at sendTaskVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:198:32)
+    at Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:139:13)
+    at Job.job (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:255:18)
+    at Job.invoke (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Job.js:171:15)
+    at /root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:268:28
+    at Timeout._onTimeout (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:228:7)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7)
+
+2025-09-08 01:12:50 - [bot stdout] [2025-09-08 01:12:50]
+ GROUP - THTOOL
+Type Sự Kiện: JOIN - Số Lượng Member Trong Sự Kiện: 1
+
+
+
+2025-09-08 01:13:00 - [bot stdout] [2025-09-08 01:13:00]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Th nào có tut rip fb
+
+
+
+2025-09-08 01:13:01 - [bot stdout] [2025-09-08 01:13:01]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 01:16:40 - [bot stdout] [2025-09-08 01:16:40]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trương Văn Ngời | Sender ID: 6013468906791112981
+              - Nội Dung: @Nguyễn gửi m video r đaya
+
+
+
+2025-09-08 01:22:40 - [bot stdout] [2025-09-08 01:22:40]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Trương Văn Ngời cap là gì
+
+
+
+2025-09-08 01:22:40 - [bot stdout] [2025-09-08 01:22:40]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 01:22:52 - [bot stdout] [2025-09-08 01:22:52]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trương Văn Ngời | Sender ID: 6013468906791112981
+              - Nội Dung: @Nguyễn tùy
+
+
+
+2025-09-08 01:22:54 - [bot stdout] [2025-09-08 01:22:54]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trương Văn Ngời | Sender ID: 6013468906791112981
+              - Nội Dung: Caption: 
+Link: https://fg41.dlfl.vn/73657fdb2b088a56d319/4543305972231563687
+
+
+
+2025-09-08 01:22:57 - [bot stdout] [2025-09-08 01:22:57]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Ghi đi
+
+
+
+2025-09-08 01:22:58 - [bot stdout] [2025-09-08 01:22:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 01:23:21 - [bot stdout] [2025-09-08 01:23:21]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trương Văn Ngời | Sender ID: 6013468906791112981
+              - Nội Dung: @Nguyễn Tái sinh hoán đổi thân phận
+
+
+
+2025-09-08 01:23:23 - [bot stdout] [2025-09-08 01:23:23]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trương Văn Ngời | Sender ID: 6013468906791112981
+              - Nội Dung: Caption: 
+Link: https://fg42.dlfl.me/3cecbd4aa51f04415d0e/1300831019137685599/87588ce6-c382-42f1-bec4-1156bd3b1019.webp
+
+
+
+2025-09-08 01:26:40 - [bot stdout] [2025-09-08 01:26:40]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: 5 tiếng 0 view
+
+
+
+2025-09-08 01:26:41 - [bot stdout] [2025-09-08 01:26:41]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f32-zfcloud.zdn.vn/0e60bc993d649c3ac575/3102372778401044035?createby=NguyễnPhiHoàng_Bot.webp
+
+
+
+2025-09-08 01:27:49 - [bot stdout] [2025-09-08 01:27:49]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Bảo | Sender ID: 7971541800453437633
+              - Nội Dung: Yeah bay acc tt r💔💔💔😭
+
+
+
+2025-09-08 01:31:50 - [bot stdout] [2025-09-08 01:31:50]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Bảo không sao 5k tôi mở
+
+
+
+2025-09-08 01:31:58 - [bot stdout] [2025-09-08 01:31:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Mở kh được tôi hoàn
+
+
+
+2025-09-08 01:31:59 - [bot stdout] [2025-09-08 01:31:59]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 01:37:41 - [bot stdout] [2025-09-08 01:37:41]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lonely | Sender ID: 1859540573140443567
+              - Nội Dung: - NHẬN LÊN TICK XANH = BM CHÍNH CHỦ CỦA KHÁCH HÀNG GIÁ 2TR5 ✅
+- CÁC PAGE QUAN TRỌNG KHÔNG MUỐN ĐỔI BM VÌ LO SỢ BM DIE HOẶC MẤT PAGE THÌ SỬ DỤNG DỊCH VỤ NÀY ĐÚNG LÀ QUÁ NGON ✅
+- LÊN TICK XANH = BM CỦA KHÁCH LUÔN ✅
+
+
+
+2025-09-08 01:40:46 - [bot stdout] [2025-09-08 01:40:46]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Bảo | Sender ID: 7971541800453437633
+              - Nội Dung: @Hiếu Nguyen gay
+
+
+
+2025-09-08 01:45:02 - [bot stdout] [2025-09-08 01:45:02]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://momoapp.page.link/uvj1PTXn4UpdNMai6?utm_source=referral_others
+
+
+
+2025-09-08 02:05:00 - [bot stderr] Lỗi khi gọi API TikTok: ReferenceError: URL_TIKTOK_SEARCH_HOANGDEV is not defined
+    at searchVideoTiktok (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/tiktok/tiktok-service.js:65:41)
+    at sendTaskVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:198:32)
+    at Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:147:13)
+    at Job.job (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:255:18)
+    at Job.invoke (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Job.js:171:15)
+    at /root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:268:28
+    at Timeout._onTimeout (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:228:7)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7)
+
+2025-09-08 02:16:50 - [bot stdout] [2025-09-08 02:16:50]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn hiếu gay
+
+
+
+2025-09-08 02:17:00 - [bot stdout] [2025-09-08 02:17:00]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Hải Nam j
+
+
+
+2025-09-08 02:17:19 - [bot stdout] [2025-09-08 02:17:19]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn tut japan t đang test trên con clone 6th
+
+
+
+2025-09-08 02:17:23 - [bot stdout] [2025-09-08 02:17:23]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f33-zfcloud.zdn.vn/56fcf8ca5723f67daf32/908250171660386952?creator=Tahn_bot.webp
+
+
+
+2025-09-08 02:17:29 - [bot stdout] [2025-09-08 02:17:29]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Hải Nam về k
+
+
+
+2025-09-08 02:17:35 - [bot stdout] [2025-09-08 02:17:35]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn mới gửi mặt
+
+
+
+2025-09-08 02:17:36 - [bot stdout] [2025-09-08 02:17:36]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://fg42.dlfl.me/3cecbd4aa51f04415d0e/1300831019137685599/87588ce6-c382-42f1-bec4-1156bd3b1019.webp
+
+
+
+2025-09-08 02:17:42 - [bot stdout] [2025-09-08 02:17:42]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Mà về không
+
+
+
+2025-09-08 02:17:48 - [bot stdout] [2025-09-08 02:17:48]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Mới gửi
+
+
+
+2025-09-08 02:17:51 - [bot stdout] [2025-09-08 02:17:51]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://fg42.dlfl.me/3cecbd4aa51f04415d0e/1300831019137685599/87588ce6-c382-42f1-bec4-1156bd3b1019.webp
+
+
+
+2025-09-08 02:17:58 - [bot stdout] [2025-09-08 02:17:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Thôi đi ngủ
+
+
+
+2025-09-08 02:18:02 - [bot stdout] [2025-09-08 02:18:02]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Sáng check lại
+
+
+
+2025-09-08 02:21:34 - [bot stdout] [2025-09-08 02:21:34]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Con fb đó t mới gắn mail ảo
+
+
+
+2025-09-08 02:21:36 - [bot stdout] [2025-09-08 02:21:36]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Ko bt có về ko
+
+
+
+2025-09-08 02:21:38 - [bot stdout] [2025-09-08 02:21:38]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://fg42.dlfl.me/3cecbd4aa51f04415d0e/1300831019137685599/87588ce6-c382-42f1-bec4-1156bd3b1019.webp
+
+
+
+2025-09-08 02:23:44 - [bot stdout] [2025-09-08 02:23:44]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f65-zpg-r.zdn.vn/jpg/6082463946476586900/306ea286ae5a25047c4b.jpg
+
+
+
+2025-09-08 02:23:51 - [bot stdout] [2025-09-08 02:23:51]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Clone reg hôm qua
+
+
+
+2025-09-08 02:23:56 - [bot stdout] [2025-09-08 02:23:56]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Nay cắn 200 bb
+
+
+
+2025-09-08 02:23:58 - [bot stdout] [2025-09-08 02:23:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 02:26:21 - [bot stdout] [2025-09-08 02:26:21]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Hải Nam Sài tool gì kb v
+
+
+
+2025-09-08 02:26:34 - [bot stdout] [2025-09-08 02:26:34]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn tay
+
+
+
+2025-09-08 02:26:43 - [bot stdout] [2025-09-08 02:26:43]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Xài tool cho acc dính tự động là lỏ
+
+
+
+2025-09-08 02:26:51 - [bot stdout] [2025-09-08 02:26:51]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Reg new dính tự động là lỏ
+
+
+
+2025-09-08 02:27:43 - [bot stdout] [2025-09-08 02:27:43]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: 50bb là báo lỗi r
+
+
+
+2025-09-08 02:27:46 - [bot stdout] [2025-09-08 02:27:46]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Fake
+
+
+
+2025-09-08 02:27:47 - [bot stdout] [2025-09-08 02:27:47]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 02:28:14 - [bot stdout] [2025-09-08 02:28:14]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn thật mà
+
+
+
+2025-09-08 02:29:16 - [bot stdout] [2025-09-08 02:29:16]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f57-zpg-r.zdn.vn/jpg/8735890569285878122/4cd0ccd5c1094a571318.jpg
+
+
+
+2025-09-08 02:29:28 - [bot stdout] [2025-09-08 02:29:28]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn
+
+
+
+2025-09-08 02:30:46 - [bot stdout] [2025-09-08 02:30:46]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Phét
+
+
+
+2025-09-08 02:30:46 - [bot stdout] [2025-09-08 02:30:46]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d46fb5286b1eca40930f/1521078719719223632?creator=Tahn_bot.webp
+
+
+
+2025-09-08 02:31:45 - [bot stdout] [2025-09-08 02:31:45]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: @Nguyễn tính chỉ tut được như anh nam mà e làm v thì thôi v
+
+
+
+2025-09-08 02:32:18 - [bot stdout] [2025-09-08 02:32:18]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: @Hải Nam quen tay r
+
+
+
+2025-09-08 02:33:41 - [bot stdout] [2025-09-08 02:33:41]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f33-zfcloud.zdn.vn/56fcf8ca5723f67daf32/908250171660386952?creator=Tahn_bot.webp
+
+
+
+2025-09-08 03:05:03 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:04 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:06 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:07 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:09 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:10 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:12 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 03:05:13 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:155:7) {
+  code: 114
+}
+
+2025-09-08 04:05:00 - [bot stderr] Lỗi khi gọi API TikTok: ReferenceError: URL_TIKTOK_SEARCH_HOANGDEV is not defined
+    at searchVideoTiktok (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/tiktok/tiktok-service.js:65:41)
+    at sendTaskVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:198:32)
+    at Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:163:13)
+    at Job.job (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:255:18)
+    at Job.invoke (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Job.js:171:15)
+    at /root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:268:28
+    at Timeout._onTimeout (/root/NQD_share_V1.5.5/node_modules/node-schedule/lib/Invocation.js:228:7)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7)
+
+2025-09-08 05:04:42 - [bot stdout] [2025-09-08 05:04:41]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: 🎁 Mời 1 Người Tham Gia Bot Nhận 1.500đ
+👤 Link: https://t.me/MoiBanKiemTien2025_bot?start=7470997119
+
+
+
+2025-09-08 05:04:42 - [bot stdout] [2025-09-08 05:04:42]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Hộ
+
+
+
+2025-09-08 05:04:48 - [bot stdout] [2025-09-08 05:04:48]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Ref với ae
+
+
+
+2025-09-08 05:04:54 - [bot stdout] [2025-09-08 05:04:54]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Xin 1 reff đi
+
+
+
+2025-09-08 05:05:03 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 0)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:05 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:07 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:08 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:09 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:11 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:12 - [bot stderr] Lỗi upload lần 1, thử lại sau 1s: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:179:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:05:14 - [bot stderr] Lỗi xử lý chart ZingMP3: ZaloApiError [ZlBotDQTApiError]: Tham số không hợp lệ
+    at file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:124:19
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Promise.all (index 1)
+    at async processUpload (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:175:9)
+    at async API.uploadAttachment (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/uploadAttachment.js:183:9)
+    at async uploadAudioFile (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:77:23)
+    at async downloadAndConvertAudio (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-voice/process-audio.js:111:27)
+    at async handleRandomChartZingMp3 (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/music/zingmp3.js:664:22)
+    at async sendTaskMusic (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:240:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:171:7) {
+  code: 114
+}
+
+2025-09-08 05:34:32 - [bot stdout] [2025-09-08 05:34:32]
+ undefined
+Type Sự Kiện: 16 - Số Lượng Member Trong Sự Kiện: 0
+
+
+
+2025-09-08 05:34:32 - [bot stdout] [2025-09-08 05:34:32]
+ Cộng Đồng Liên Quân NVH
+Type Sự Kiện: JOIN - Số Lượng Member Trong Sự Kiện: 1
+
+
+
+2025-09-08 05:34:33 - [bot stdout] [2025-09-08 05:34:33]
+ Cộng Đồng Liên Quân NVH
+Type Sự Kiện: JOIN - Số Lượng Member Trong Sự Kiện: 1
+
+
+
+2025-09-08 05:55:33 - [bot stdout] [2025-09-08 05:55:33]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Anh Khoa ] | ID: 7105025554334371579
+              - Content: Caption: 
+Link: https://f16-zpc.zdn.vn/jpg/9033560043860723339/ee7bfca5db7950270968.jpg
+
+
+
+2025-09-08 05:55:38 - [bot stdout] [2025-09-08 05:55:38]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Anh Khoa ] | ID: 7105025554334371579
+              - Content: https://www.facebook.com/share/17Ds9FTxtd/
+
+
+
+2025-09-08 05:55:54 - [bot stdout] [2025-09-08 05:55:54]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Anh Khoa ] | ID: 7105025554334371579
+              - Content: 11h35p hôm nay m bú acc ff đi
+
+
+
+2025-09-08 06:06:36 - [bot stdout] [2025-09-08 06:06:36]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trần Nam | Sender ID: 550700939336684997
+              - Nội Dung: https://hashup.cc/?ref=65352
+
+
+
+2025-09-08 06:06:50 - [bot stdout] [2025-09-08 06:06:50]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Trần Nam | Sender ID: 550700939336684997
+              - Nội Dung: Giúp vs
+
+
+
+2025-09-08 17:25:28 - Bot started
+2025-09-08 17:25:35 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-08 17:26:33 - [bot stderr] Lỗi đọc tệp admin: Error: ENOENT: no such file or directory, open '/root/NQD_share_V1.5.5/assets/data/list_admin.json'
+    at Object.readFileSync (node:fs:453:20)
+    at readAdmins (file:///root/NQD_share_V1.5.5/src/utils/io-json.js:28:21)
+    at file:///root/NQD_share_V1.5.5/src/index.js:25:21 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/root/NQD_share_V1.5.5/assets/data/list_admin.json'
+}
+
+2025-09-08 17:26:34 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-08 17:26:34 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-08 17:26:34 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-08 17:26:34 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-08 17:26:34 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-08 17:26:34 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+
+2025-09-08 17:26:34 - [bot stdout] Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+Đã tải xong config anti service
+
+2025-09-08 17:26:34 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-08 17:26:34 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-08 17:26:34 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-08 17:26:34 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-08 17:26:43 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-08 17:26:43 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-08 17:26:54 - [bot stdout] [2025-09-08 17:26:54]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: prefix
+
+
+
+2025-09-08 17:27:29 - [bot stdout] [2025-09-08 17:27:29]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: @Nguyễn Đức Trọng cái T ở dưới author
+
+
+
+2025-09-08 17:27:32 - [bot stdout] [2025-09-08 17:27:32]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Caption: 
+Link: https://f58-zpg-r.zdn.vn/jpg/8090328507565585944/a41100f90f1e8440dd0f.jpg
+
+
+
+2025-09-08 17:27:39 - [bot stdout] [2025-09-08 17:27:39]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Dc gái nhắn tin
+
+
+
+2025-09-08 17:27:48 - [bot stdout] [2025-09-08 17:27:48]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Sướng thí
+
+
+
+2025-09-08 17:27:49 - [bot stdout] [2025-09-08 17:27:49]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: Lẹo luôn
+
+
+
+2025-09-08 17:27:50 - [bot stdout] [2025-09-08 17:27:50]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Sticker ID: 45427 | 11906 | 3
+
+
+
+2025-09-08 17:27:55 - [bot stdout] [2025-09-08 17:27:55]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: Vl
+
+
+
+2025-09-08 17:27:57 - [bot stdout] [2025-09-08 17:27:57]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: Acc t mà
+
+
+
+2025-09-08 17:27:57 - [bot stdout] [2025-09-08 17:27:57]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn Đức Trọng | Sender ID: 6874361755509526279
+              - Nội Dung: @Thiệu Hoàng trên authorr r cơ mà:)
+
+
+
+2025-09-08 17:30:46 - Bot started
+2025-09-08 17:30:53 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-08 17:31:26 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-08 17:31:26 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-08 17:31:26 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-08 17:31:26 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-08 17:31:26 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+
+2025-09-08 17:31:26 - [bot stdout] Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+
+2025-09-08 17:31:26 - [bot stdout] Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+
+2025-09-08 17:31:26 - [bot stdout] Khởi động service quản lý data game hoàn tất
+
+2025-09-08 17:31:26 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-08 17:31:26 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-08 17:31:26 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-08 17:31:26 - [bot stdout] Đã tải xong config anti service
+
+2025-09-08 17:31:26 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-08 17:31:26 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-08 17:31:35 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-08 17:31:35 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-08 17:31:52 - [bot stdout] [2025-09-08 17:31:52]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Caption: 
+Link: https://f61-zpg-r.zdn.vn/jpg/2219439356738179/fd9cdc58dfbf54e10dae.jpg
+
+
+
+2025-09-08 17:31:57 - [bot stdout] [2025-09-08 17:31:57]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Có chơi fifai
+
+
+
+2025-09-08 17:32:06 - [bot stdout] [2025-09-08 17:32:06]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Thiệu Hoàng | Sender ID: 1461673697152494121
+              - Nội Dung: Caption: 
+Link: https://f34-zfcloud.zdn.vn/d0a142cfc81869463009/5382490416100749840?sticker.webp
+
+
+
+2025-09-08 17:32:06 - [bot stdout] [2025-09-08 17:32:06]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: Lẹo luôn
+
+
+
+2025-09-08 17:32:38 - [bot stdout] [2025-09-08 17:32:38]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Nãy múa nak 3/7:))
+
+
+
+2025-09-08 17:32:54 - [bot stdout] [2025-09-08 17:32:54]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: Caption: text_1.txt
+Link: https://file-stal-2.dlfl.vn/gr/8b73c9e8808a75d42c9b/1057246867293373997
+
+
+
+2025-09-08 17:33:19 - [bot stdout] [2025-09-08 17:33:19]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Ok chưa ae
+
+
+
+2025-09-08 17:33:24 - [bot stdout] [2025-09-08 17:33:24]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Đẳng cấp
+
+
+
+2025-09-08 17:34:15 - [bot stdout] [2025-09-08 17:34:15]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Caption: 
+Link: https://f61-zpg-r.zdn.vn/jpg/7617475021514237702/e24fdaafe24869163059.jpg
+
+
+
+2025-09-08 17:34:21 - [bot stdout] [2025-09-08 17:34:21]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Lụm nhẹ flo ae nhé
+
+
+
+2025-09-08 17:34:36 - [bot stdout] [2025-09-08 17:34:36]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Caption: 
+Link: https://f33-zfcloud.zdn.vn/56fcf8ca5723f67daf32/908250171660386952?creator=Tahn_bot.webp
+
+
+
+2025-09-08 17:34:48 - [bot stdout] [2025-09-08 17:34:48]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Hải Nam | Sender ID: 1155704392364535656
+              - Nội Dung: Đoán vội bậc B
+
+
+
+2025-09-08 17:34:54 - [bot stdout] [2025-09-08 17:34:54]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Ae đoán x
+
+
+
+2025-09-08 17:34:58 - [bot stdout] [2025-09-08 17:34:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Xem
+
+
+
+2025-09-08 17:35:04 - [bot stdout] [2025-09-08 17:35:04]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Đc bao nhiêu
+
+
+
+2025-09-08 17:35:09 - [bot stdout] [2025-09-08 17:35:09]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn Đức Trọng | Sender ID: 6874361755509526279
+              - Nội Dung: @Thiệu Hoàng dại gái ✅
+
+
+
+2025-09-08 17:35:18 - [bot stdout] [2025-09-08 17:35:18]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Ccc game lolll
+
+
+
+2025-09-08 17:35:18 - [bot stdout] [2025-09-08 17:35:18]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Kd
+
+
+
+2025-09-08 17:35:19 - [bot stdout] [2025-09-08 17:35:19]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Ditme
+
+
+
+2025-09-08 17:35:20 - [bot stdout] [2025-09-08 17:35:20]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Cc
+
+
+
+2025-09-08 17:35:23 - [bot stdout] [2025-09-08 17:35:23]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: :)?
+
+
+
+2025-09-08 17:35:31 - [bot stdout] [2025-09-08 17:35:31]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: @Nguyễn Bách Hào vl
+
+
+
+2025-09-08 17:35:34 - [bot stdout] [2025-09-08 17:35:34]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Nổ 300k bắn xuống 100k
+
+
+
+2025-09-08 17:35:36 - [bot stdout] [2025-09-08 17:35:36]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Ditme
+
+
+
+2025-09-08 17:35:37 - [bot stdout] [2025-09-08 17:35:37]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Lê Quang Hào | Sender ID: 2794442392709191590
+              - Nội Dung: Đưa hào lát vê gát kéo ko chịu
+
+
+
+2025-09-08 17:35:40 - [bot stdout] [2025-09-08 17:35:40]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Caption: 
+Link: https://f61-zpg-r.zdn.vn/jpg/3677359742819506200/35d3e890dd7756290f66.jpg
+
+
+
+2025-09-08 17:35:55 - [bot stdout] [2025-09-08 17:35:55]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Cayyyyy vlll
+
+
+
+2025-09-08 17:35:57 - [bot stdout] [2025-09-08 17:35:57]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Nguyễn | Sender ID: 8721367991852091241
+              - Nội Dung: Sticker ID: 50619 | 12658 | 3
+
+
+
+2025-09-08 17:42:53 - [bot stdout] [2025-09-08 17:42:53]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Vlm
+
+
+
+2025-09-08 17:42:58 - [bot stdout] [2025-09-08 17:42:58]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: 0/4/3 r
+
+
+
+2025-09-08 17:43:09 - [bot stdout] [2025-09-08 17:43:09]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Đào | Sender ID: 5283346062058663219
+              - Nội Dung: Afk
+
+
+
+2025-09-08 17:43:48 - [bot stdout] [2025-09-08 17:43:48]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Việt Nhật | Sender ID: 2598104566128516207
+              - Nội Dung: E để không 1 cái pc , 1 cái adr giờ làm sao treo tap kiếm thêm đc ko ạ
+
+
+
+2025-09-08 17:44:06 - [bot stdout] [2025-09-08 17:44:06]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Việt Nhật | Sender ID: 2598104566128516207
+              - Nội Dung: Có sư phụ nào chỉ ngách em với ạ
+
+
+
+2025-09-08 17:45:37 - [bot stdout] [2025-09-08 17:45:37]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: GROUP - THTOOL | Group ID: 3841273336507288879
+              - Người Gửi: Phúc | Sender ID: 2225179023992113536
+              - Nội Dung: @Việt Nhật thoải mái b
+
+
+
+2025-09-08 17:45:57 - [bot stdout] [2025-09-08 17:45:57]
+ Hỗ Trợ Mạng Xã Hội - Mr Đạt 1
+Type Sự Kiện: LEAVE - Số Lượng Member Trong Sự Kiện: 1
+
+
+
+2025-09-08 17:46:24 - Bot stopped by user (SIGINT). Exiting process...
+2025-09-08 17:46:24 - Bot stopped
+2025-09-08 17:46:24 - Bot process was closed unexpectedly. Restarting after 1 seconds...
+2025-09-09 00:31:36 - Bot started
+2025-09-09 00:31:43 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-09 00:32:35 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-09 00:32:35 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-09 00:32:35 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-09 00:32:35 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-09 00:32:35 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+
+2025-09-09 00:32:35 - [bot stdout] Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+
+2025-09-09 00:32:35 - [bot stdout] Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+
+2025-09-09 00:32:35 - [bot stdout] Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+
+2025-09-09 00:32:35 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+Đã tải xong config anti service
+
+2025-09-09 00:32:35 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-09 00:32:35 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-09 00:32:35 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-09 00:32:36 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-09 00:32:45 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-09 00:32:45 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-09 00:32:56 - [bot stdout] [2025-09-09 00:32:56]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: prefix
+
+
+
+2025-09-09 00:32:56 - [bot stdout] [2025-09-09 00:32:56]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: Prefix bây giờ của bot là: .
+
+
+
+2025-09-09 00:32:59 - [bot stdout] [2025-09-09 00:32:59]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: .
+
+
+
+2025-09-09 00:34:08 - [bot stdout] [2025-09-09 00:34:08]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Lukaku | Sender ID: 5396780846522964356
+              - Nội Dung: .
+
+
+
+2025-09-09 00:34:14 - [bot stdout] [2025-09-09 00:34:14]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Lukaku | Sender ID: 5396780846522964356
+              - Nội Dung: prefix
+
+
+
+2025-09-09 16:52:46 - Bot started
+2025-09-09 16:52:55 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-09 16:53:46 - [bot stdout] [34mINFO[0m Logged in as 850466918292943020
+
+2025-09-09 16:53:47 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-09 16:53:47 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-09 16:53:47 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-09 16:53:47 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+
+2025-09-09 16:53:47 - [bot stdout] Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+
+2025-09-09 16:53:47 - [bot stdout] Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+
+2025-09-09 16:53:47 - [bot stdout] Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+
+2025-09-09 16:53:47 - [bot stdout] Đã tải xong config anti service
+
+2025-09-09 16:53:47 - [bot stdout] Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-09 16:53:47 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-09 16:53:47 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-09 16:53:47 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-09 16:53:47 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-09 16:53:56 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-09 16:53:56 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-09 16:54:12 - [bot stdout] [2025-09-09 16:54:12]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: prefix
+
+
+
+2025-09-09 16:54:12 - [bot stdout] [2025-09-09 16:54:12]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: Prefix bây giờ của bot là: .
+
+
+
+2025-09-09 16:54:15 - [bot stdout] [2025-09-09 16:54:14]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: .yt
+
+
+
+2025-09-09 16:54:21 - [bot stdout] [2025-09-09 16:54:21]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: .yt Trình
+
+
+
+2025-09-09 16:54:25 - [bot stdout] [2025-09-09 16:54:25]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: Caption: @Cường
+Đây là danh sách video tôi tìm thấy từ Youtube:
+Hãy trả lời tin nhắn này với số thứ tự video bạn muốn xem!
+
+VD: 1 hoặc 1 audio
+Link: https://f66-zpg-r.zdn.vn/4542761233370401946/e60a21bedf5654080d47.jpg
+
+
+
+2025-09-09 16:54:42 - [bot stdout] [2025-09-09 16:54:42]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: 1
+
+
+
+2025-09-09 16:55:13 - [bot stderr] Lỗi khi tải video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cba0] Failed to resolve hostname fg42.dlfl.vn: System error
+https://fg42.dlfl.vn/b53af9766288c3d69a99/2734404376502690310: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async handleSendMediaYoutube (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/youtube/youtube-service.js:724:5)
+    at async handleYoutubeReply (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/youtube/youtube-service.js:541:14)
+    at async handleOnReplyFromUser (file:///root/NQD_share_V1.5.5/src/service-dqt/service.js:82:7)
+    at async messagesUser (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:212:24)
+    at async Listener.<anonymous> (file:///root/NQD_share_V1.5.5/src/index.js:142:5) {
+  code: null
+}
+
+2025-09-09 16:55:37 - [bot stdout] [2025-09-09 16:55:37]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: b | Group ID: 7875717994104887085
+              - Người Gửi: Cường | Sender ID: 850466918292943020
+              - Nội Dung: [bot stderr] Lỗi khi tải video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cba0] Failed to resolve hostname fg42.dlfl.vn: System error
+https://fg42.dlfl.vn/b53af9766288c3d69a99/2734404376502690310: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async handleSendMediaYoutube (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/youtube/youtube-service.js:724:5)
+    at async handleYoutubeReply (file:///root/NQD_share_V1.5.5/src/service-dqt/api-crawl/youtube/youtube-service.js:541:14)
+    at async handleOnReplyFromUser (file:///root/NQD_share_V1.5.5/src/service-dqt/service.js:82:7)
+    at async messagesUser (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:212:24)
+    at async Listener.<anonymous> (file:///root/NQD_share_V1.5.5/src/index.js:142:5) {
+  code: null
+}
+
+
+
+2025-09-09 17:05:02 - [bot stderr] Lỗi khi gửi video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cb30] Failed to resolve hostname files.catbox.moe: System error
+https://files.catbox.moe/4j9q5u.mp4: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at async sendRandomGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-video/send-video.js:231:9)
+    at async sendTaskGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:185:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:74:7) {
+  code: null
+}
+
+2025-09-09 17:05:04 - [bot stderr] Lỗi khi gửi video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cb30] Failed to resolve hostname files.catbox.moe: System error
+https://files.catbox.moe/yww0lz.mp4: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at async sendRandomGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-video/send-video.js:231:9)
+    at async sendTaskGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:185:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:74:7) {
+  code: null
+}
+
+2025-09-09 17:05:06 - [bot stderr] Lỗi khi gửi video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cb30] Failed to resolve hostname files.catbox.moe: System error
+https://files.catbox.moe/z553s1.mp4: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at async sendRandomGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-video/send-video.js:231:9)
+    at async sendTaskGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:185:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:74:7) {
+  code: null
+}
+
+2025-09-09 17:05:11 - [bot stderr] Lỗi khi gửi video: ZaloApiError [ZlBotDQTApiError]: Unable to get video content: ffprobe exited with code 1
+ffprobe version N-66595-gc2b38619c0-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2023 the FFmpeg developers
+  built with gcc 8 (Debian 8.3.0-6)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzimg
+  libavutil      58. 14.100 / 58. 14.100
+  libavcodec     60. 22.100 / 60. 22.100
+  libavformat    60. 10.100 / 60. 10.100
+  libavdevice    60.  2.101 / 60.  2.101
+  libavfilter     9.  8.102 /  9.  8.102
+  libswscale      7.  3.100 /  7.  3.100
+  libswresample   4. 11.100 /  4. 11.100
+  libpostproc    57.  2.100 / 57.  2.100
+[tcp @ 0x3d9cb30] Failed to resolve hostname files.catbox.moe: System error
+https://files.catbox.moe/hiqdk3.mp4: Input/output error
+
+    at API.sendVideo (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendVideo.js:67:13)
+    at async sendRandomGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/chat-zalo/chat-special/send-video/send-video.js:231:9)
+    at async sendTaskGirlVideo (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:185:9)
+    at async Object.task (file:///root/NQD_share_V1.5.5/src/service-dqt/scheduler/scheduler.js:74:7) {
+  code: null
+}
+
+2025-09-09 17:36:34 - [bot stdout] [2025-09-09 17:36:34]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Vilâm | Sender ID: 872415762608234874
+              - Nội Dung: Có chức năng reg gmail reg tiktok nuôi tiktok autu golike autu kèo roam Ib em báo giá ạ
+
+
+
+2025-09-09 17:36:35 - [bot stdout] [2025-09-09 17:36:35]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Vilâm | Sender ID: 872415762608234874
+              - Nội Dung: DỊCH VỤ FACEBOOK & CÔNG NGHỆ - Với ACC MXH VIP 
+
+Xin chào, bên mình chuyên cung cấp các dịch vụ sau:
+
+🔹 Dịch vụ Facebook:
+
+Lên tích xanh Facebook cá nhân chính chủ
+
+Lên tích xanh Fanpage (page thường, page tên giả, page thương hiệu)
+
+Mở khóa tài khoản bị dạng: 282 / 956 / 811
+
+Lấy lại Facebook bị hack, mất quyền truy cập
+
+Nhận dame tài khoản Facebook tổng hợp (theo yêu cầu)
+
+Hỗ trợ kháng  Fanpage / Group  chiếm
+
+🔹 Dịch vụ công nghệ:
+
+Thiết kế website, làm tool tự động theo yêu cầu
+(Giá cả hợp lý – có thể thương lượng, nhận làm nhanh)
+
+🔹 Dịch vụ ACC MXH 
+bÁN ACC Tiktok với clon FB với Via FB 
+(Giá cả hợp lý nhất thị trường)
+
+
+
+2025-09-09 17:36:39 - [bot stdout] [2025-09-09 17:36:39]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KTOOL | Group ID: 3841697252607480625
+              - Người Gửi: Vilâm | Sender ID: 872415762608234874
+              - Nội Dung: Caption: 
+Link: https://f63-zpg-r.zdn.vn/jpg/5547945050763035161/f19d166bcb8440da1995.jpg
+
+
+
+2025-09-09 18:51:21 - Bot started
+2025-09-09 18:51:27 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-09 18:52:17 - [bot stdout] [34mINFO[0m Logged in as 573354278821951136
+
+2025-09-09 18:52:17 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-09 18:52:17 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-09 18:52:17 - [bot stderr] node:events:492
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3300
+    at Server.setupListenHandle [as _listen2] (node:net:1872:16)
+    at listenInCluster (node:net:1920:12)
+    at Server.listen (node:net:2008:7)
+    at startWebServer (file:///root/NQD_share_V1.5.5/src/web-service/web-server.js:302:14)
+    at initService (file:///root/NQD_share_V1.5.5/src/service-dqt/service.js:47:5)
+    at file:///root/NQD_share_V1.5.5/src/index.js:137:1
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1899:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3300
+}
+
+Node.js v20.10.0
+
+2025-09-09 18:52:17 - Bot Ä‘Ă£ thoĂ¡t vá»›i mĂ£: 1
+2025-09-09 18:52:17 - No such process to kill (ESRCH)
+2025-09-09 18:52:18 - Bot started
+2025-09-09 18:52:18 - Bot restarted
+2025-09-09 18:52:22 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-09 18:53:43 - Bot started
+2025-09-09 18:53:48 - [bot stdout] 
+> zlbotdqt@1.5.5 start
+> node src/index.js
+
+
+2025-09-09 18:54:26 - [bot stdout] [34mINFO[0m Logged in as 573354278821951136
+
+2025-09-09 18:54:26 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm từ khóa thô tục
+
+2025-09-09 18:54:26 - [bot stdout] By not specifying 'modelOrUrl' parameter, you're using the default model: 'MobileNetV2'. See NSFWJS docs for instructions on hosting your own model (https://github.com/infinitered/nsfwjs?tab=readme-ov-file#host-your-own-model).
+
+2025-09-09 18:54:26 - [bot stdout] Web server đã khởi tạo thành công trên port 3300
+
+2025-09-09 18:54:26 - [bot stdout] Khởi động và nạp dữ liệu minigame nông trại hoàn tất
+
+2025-09-09 18:54:26 - [bot stdout] Đã tải xong config anti service
+Đã khởi động schedule kiểm tra thay đổi config anti
+
+2025-09-09 18:54:26 - [bot stdout] Đã nạp dữ liệu cache từ file thành công
+
+2025-09-09 18:54:26 - [bot stdout] Khởi động service quản lý cache link platform hoàn tất
+
+2025-09-09 18:54:26 - [bot stdout] Đã nạp dữ liệu game từ file thành công
+
+2025-09-09 18:54:26 - [bot stdout] Khởi động và nạp dữ liệu minigame bầu cua hoàn tất
+Khởi động và nạp dữ liệu minigame chẵn lẻ hoàn tất
+
+2025-09-09 18:54:26 - [bot stdout] Khởi động và nạp dữ liệu minigame tài xỉu hoàn tất
+
+2025-09-09 18:54:26 - [bot stdout] Khởi động và nạp dữ liệu minigame Vietlott 6/55 hoàn tất
+Khởi động service quản lý data game hoàn tất
+
+2025-09-09 18:54:27 - [bot stderr] 
+============================
+Hi, looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, visit https://github.com/tensorflow/tfjs-node for more details. 
+============================
+
+2025-09-09 18:54:36 - [bot stdout] Đã khởi động schedule kiểm tra vi phạm nude
+
+2025-09-09 18:54:36 - [bot stdout] [2025-09-09 18:54:36]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Lukaku ] | ID: 8454955923211593218
+              - Content: alo
+
+
+
+2025-09-09 18:54:36 - [bot stdout] ✓ Khởi tạo database thành công
+
+2025-09-09 18:54:36 - [bot stdout] [2025-09-09 18:54:36]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Milo ] | ID: 8454955923211593218
+              - Content: Xin chào Lukaku!
+
+Link Groups Box Của Tôi 
+https://zalo.me/g/ffqiqj048
+Bot Free Share By N Q D
+
+Muốn Thuê Bot Zalo Hoặc Mua Bot Zalo Có Mybot, Bot Rải Liên Hệ với Admin N Q D Qua Link Sau: https://zaloapp.com/qr/p/gocjf95sb529?src=qr
+
+
+
+2025-09-09 18:54:36 - [bot stderr] Mã Lỗi: 114 - > Chú Thích Lỗi Tin Nhắn: Tham số không hợp lệ
+Nội Dung Lỗi: ZlBotDQTApiError: Tham số không hợp lệ
+    at API.getQRLink (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/getQRZalo.js:36:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async API.sendBusinessCard (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendBusinessCard.js:32:23)
+    at async checkAndSendBusinessCard (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:75:9)
+    at async messagesUser (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:141:53)
+    at async Listener.<anonymous> (file:///root/NQD_share_V1.5.5/src/index.js:142:5)
+
+2025-09-09 18:54:36 - Mã Lỗi: 114 - > Chú Thích Lỗi Tin Nhắn: Tham số không hợp lệ
+Nội Dung Lỗi: ZlBotDQTApiError: Tham số không hợp lệ
+    at API.getQRLink (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/getQRZalo.js:36:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async API.sendBusinessCard (file:///root/NQD_share_V1.5.5/src/api-zalo/apis/sendBusinessCard.js:32:23)
+    at async checkAndSendBusinessCard (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:75:9)
+    at async messagesUser (file:///root/NQD_share_V1.5.5/src/automations/event-send-msg.js:141:53)
+    at async Listener.<anonymous> (file:///root/NQD_share_V1.5.5/src/index.js:142:5)
+2025-09-09 18:54:37 - [bot stdout] [2025-09-09 18:54:37]
+ Có Mesage Riêng tư mới:
+              - Sender Name: [ Lukaku ] | ID: 8454955923211593218
+              - Content: rep thử đi
+
+
+
+2025-09-09 18:54:41 - [bot stdout] [2025-09-09 18:54:41]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: BLOXSTOREVN.SITE | Group ID: 677312564921166386
+              - Người Gửi: Tùng Anh | Sender ID: 5626614252909813313
+              - Nội Dung: Caption: Xin Đừng Xoá 😭
+Tương Tác Ngon . Pro 
+ ❤️ 10k Tim chỉ 3k
+📎 Fl TikTok Live Rate 7
+⚡️Tk HMA chỉ có 4k
+ 🔥có Capcut pro , canva pro, nexfix ,youtobe prenium giá rẻ nhất thị trường
+✨ proxy IP v6 chỉ 7k ...vvv 
+ 💸 Min nạp 2k cộng tiền 1s
+⚡️ Rate rẻ nhất thị trường  
+ 🚀 Lên đơn là chạy  🌍 Tuyển sll Site Con + API Free  💬 Link Box Zalo – : https://zalo.me/g/wpktlp146
+Link: https://f62-zpg-r.zdn.vn/jpg/5158574309273792881/3648e4f95912d24c8b03.jpg
+
+
+
+2025-09-09 18:55:00 - [bot stdout] [2025-09-09 18:55:00]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: BLOXSTOREVN.SITE | Group ID: 677312564921166386
+              - Người Gửi: Phương Uyên | Sender ID: 4883938832476504467
+              - Nội Dung: Level: 30 | Rank: Tinh Anh III [0★] | Quân Huy: 0 | Lịch Sử Nạp: No | Sò: 0 | Quốc Gia: VN | Đăng Nhập Gần Đây: 13:08:32 24/08/2025 | Ngày Đăng Ký: 21:14:52 26/08/2017 | Tướng: 108 | Skin: 332 | Authen: No | SĐT: Yes | Email: Yes [Đã Xác Thực] | CMND: Yes | FB: No | Ban: No | SS: 22 [Valhein Đệ nhất thần thám, Điêu Thuyền Tiệc bãi biển, Violet Vợ người ta, Lữ Bố Cửu Thiên Lôi Thần, Butterfly Kim Ngư thần nữ, Cresht Bách tướng Lão tam, Yorn Long thần soái, Yorn Vệ Binh ngân hà, Ngộ Không Tân niên Võ thần, Tulen Tân thần thiên hà, Tulen Tiêu Dao Vũ Thần, TelAnnas Vũ khúc yêu hồ, Capheny Kimono, Arduin Ngạo Hổ Hàn Đao, Enzo Sát thần Bạch Hổ, Zata Chí tôn Tà phượng, Liliana Nguyệt mị ly, Paine Tử xà bá tước, Laville Xạ thần Tinh Vệ, Ilumia Nộ hải Thiên ngư, Bijan Hoàng Kim cơ giáp, Charlotte Hexsword] | SSS: No Skin | Anime: No Skin | Other: 7 [Valhein Xạ thần Kagutsuchi, Alice Phi hành gia, Nakroth Siêu việt, Butterfly Bình minh tận thế, Ngộ Không Nhóc tì bá đạo, Enzo Hồng hạc thị vệ, Elsu DJ <Siêu Đẳng>] | Tình Trạng: Acc Full
+
+
+
+2025-09-09 18:55:00 - [bot stdout] [2025-09-09 18:55:00]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: BLOXSTOREVN.SITE | Group ID: 677312564921166386
+              - Người Gửi: Phương Uyên | Sender ID: 4883938832476504467
+              - Nội Dung: SELL MỘT ACC SIÊU NHIỀU SS XỊN UT 90 SS XỊN VÔ SỐ 17K
+
+
+
+2025-09-09 18:55:03 - [bot stdout] [2025-09-09 18:55:03]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: KYC BEBI 2 | Group ID: 4221842856589765058
+              - Người Gửi: Duy Khánh | Sender ID: 9043109310981572395
+              - Nội Dung: @All  cần 10 kyc shopee có check ai nhận ib nhé 1ng 3 lần 50/1 150/3 check done 1-1 K CẦN CHÂN DUNG, có nfc 18+
+
+
+
+2025-09-09 18:55:15 - [bot stdout] [2025-09-09 18:55:15]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: BLOXSTOREVN.SITE | Group ID: 677312564921166386
+              - Người Gửi: تㅤ Ngọc Hảoㅤ٭ ⸙̈̈̈̎̈̎̈̎̈̎̈̎ ٭ ‮ ‮ ‮ت ‮ | Sender ID: 6506483325393671199
+              - Nội Dung: @Pyrooooooo Onunin
+
+
+
+2025-09-09 18:55:23 - [bot stdout] [2025-09-09 18:55:23]
+ Có Mesage nhóm mới:
+              - Tên Nhóm: BLOXSTOREVN.SITE | Group ID: 677312564921166386
+              - Người Gửi: تㅤ Ngọc Hảoㅤ٭ ⸙̈̈̈̎̈̎̈̎̈̎̈̎ ٭ ‮ ‮ ‮ت ‮ | Sender ID: 6506483325393671199
+              - Nội Dung: @Tùng Anh
+
+
+
